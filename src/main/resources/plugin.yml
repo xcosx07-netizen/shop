@@ -1,0 +1,9 @@
+name: PinkShop
+version: 1.0.0
+main: me.alzubairking.pinkshop.PinkShop
+api-version: '1.21'
+author: alzubairking11
+depend: [Vault]
+commands:
+  shop:
+    description: Open the shop

@@ -1,0 +1,14 @@
+# category -> icon, then items as MATERIAL: price for ONE item
+categories:
+  End:
+    icon: END_STONE
+    items: {ENDER_CHEST: 500, ENDER_PEARL: 50, END_STONE: 5, CHORUS_FRUIT: 10, SHULKER_SHELL: 1500}
+  Nether:
+    icon: NETHERRACK
+    items: {BLAZE_ROD: 60, NETHER_WART: 15, GLOWSTONE: 20, MAGMA_BLOCK: 10, QUARTZ: 8}
+  Gear:
+    icon: TOTEM_OF_UNDYING
+    items: {TOTEM_OF_UNDYING: 1000, OBSIDIAN: 30, END_CRYSTAL: 200, GOLDEN_APPLE: 100, EXPERIENCE_BOTTLE: 25}
+  Food:
+    icon: COOKED_BEEF
+    items: {COOKED_BEEF: 5, BREAD: 3, GOLDEN_CARROT: 12, APPLE: 3, COOKED_CHICKEN: 4}
